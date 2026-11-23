@@ -36,7 +36,7 @@ fácil de achar no Google e com alguém cuidando dele depois da entrega.
 | 🛠️ | **Cuidado mensal** | Hospedagem gerenciada, domínio, SSL, backups, atualizações e suporte pelo WhatsApp |
 | 🤖 | **Automação e IA** | Tirar do caminho as tarefas repetitivas do dia a dia |
 | 📱 | **Conteúdo para redes** | Carrosséis, posts e vídeos curtos para o Instagram da empresa |
-| 🛡️ | **Cibersegurança** | Avaliação de segurança e pentest, sempre com autorização por escrito |
+| 🛡️ | **Cibersegurança** | Avaliação de segurança e pentest, sempre com autorização por escrito, e bug bounty no HackerOne |
 
 ## No ar
 
@@ -60,6 +60,7 @@ fácil de achar no Google e com alguém cuidando dele depois da entrega.
 </p>
 
 <a href="https://tryhackme.com/p/GaahZanelato"><img src="https://tryhackme-badges.s3.amazonaws.com/GaahZanelato.png" alt="TryHackMe" height="60"></a>
+<a href="https://hackerone.com/gaahzanelato?type=user"><img src="https://img.shields.io/badge/HackerOne-gaahzanelato-000000?style=for-the-badge&logo=hackerone&logoColor=white" alt="HackerOne gaahzanelato"></a>
 
 ## A equipe
 
